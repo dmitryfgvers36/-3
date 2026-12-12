@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataFlow Solutions — Каталог товаров</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Каталог товаров «DataFlow Solutions»</h1>
+
+    <!-- Блок статистики -->
+    <section id="stats-container" class="stats-panel"></section>
+
+    <!-- Панель управления -->
+    <section class="controls">
+      <input type="text" id="search-input" placeholder="Поиск по названию...">
+      
+      <select id="category-select">
+        <option value="all">Все категории</option>
+        <option value="Электроника">Электроника</option>
+        <option value="Бытовая техника">Бытовая техника</option>
+        <option value="Мебель">Мебель</option>
+        <option value="Одежда и обувь">Одежда и обувь</option>
+      </select>
+
+      <div class="price-filter">
+        <input type="number" id="min-price" placeholder="Цена от">
+        <input type="number" id="max-price" placeholder="Цена до">
+      </div>
+
+      <div class="sort-buttons">
+        <button id="sort-price-asc">Цена ↑</button>
+        <button id="sort-price-desc">Цена ↓</button>
+        <button id="sort-rating">По рейтингу ★</button>
+      </div>
+
+      <div class="discount-box">
+        <input type="number" id="discount-input" placeholder="Скидка %" min="1" max="99">
+        <button id="apply-discount-btn">Применить скидку</button>
+        <button id="reset-btn" class="secondary">Сброс</button>
+      </div>
+    </section>
+
+    <!-- Сетка товаров -->
+    <main id="catalog-grid" class="grid"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
